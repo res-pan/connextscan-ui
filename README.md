@@ -1,15 +1,14 @@
-# Connextscan UI
-This is the frontend part of the [Connextscan](https://connextscan.io). The project is connect to the [Connextscan API](https://github.com/CoinHippo-Labs/connextscan-api) and implemented based on [Next.js](https://nextjs.org).
+Hello,
 
-## URLs
-- mainnet: [https://connextscan.io](https://connextscan.io)
-- testnet: [https://testnet.connextscan.io](https://testnet.connextscan.io)
+We are aware of Circulate Money, Zino Finance, ZeroG, PerfectSwap, and Hypervault.
 
-### Prerequisites
-node >= 16.0.0
+We also have one of your former developer addresses: 0xF4c8916A6E722B52415C1866edC3cb09E15671EF.
 
-## Run on [localhost:3000](http://localhost:3000)
-```bash
-yarn
-yarn dev
-```
+In addition, we have records of the websites you used (such as Tenderly with the project ButcherFinance, and even https://luma.com/user/usr-TiWmGDBYqiDIQHt).
+
+You now have 24 hours to keep 10% and return the rest. After that, you know very well it will be quite simple for the authorities to track you down.
+
+The deal is simple.
+We await your response.
+
+Regards
